@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./Tip_Cal.css">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <header class = "container">
+    <h1>Tip Calculator</h1>
+
+    <p>Enter your bill amount and tip percentage to calculate the total: </p>
+
+    <label for="bill"> Bill Amount in £: </label>
+    <input type="number" id = "bill"> <br> 
+
+    <label for= "tip"> Tip Percentage: </label>
+    <input type="number" id= "tip"> <br><br>
+    
+    <button id="calculate">Calculate Amount</button> <br><br>
+
+    <label for="total">Total:</label>
+    <span id="total"></span>
+
+</header>
+<script src="Tip_Cal.js" ></script>
+</body>
+</html>
